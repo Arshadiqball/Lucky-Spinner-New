@@ -1,0 +1,481 @@
+:root {
+    --dd-color1: #D30909 !important;
+    --dd-color2: white;
+    --dd-color3: #4D4D4D;
+    --dd-color4: white;
+    --dd-shadow: 0 0 32px 0 rgba(0, 0, 0, 0.1);
+}
+.picker1 {
+    --dd-color1: #D30909 !important;
+}
+#logo img{
+    width: 180px;
+}
+a.button.border, a.button{
+    background: #D30909;
+}
+#header.cloned #logo img{
+    max-width: 180px;
+}
+#header {
+    padding: 22px 35px 80px 35px;
+}
+#header.cloned{
+    padding: 18px 30px 20px 15px;
+}
+.homepage-5 .parallax-searchs.home17 {
+    background: url(../images/bg/Best+of+The+Best+Hotels+in+Dubai+with+a+View+3.jpg) no-repeat center center;
+    background-size: cover;
+    background-attachment: scroll !important;
+    width: 100%;
+    height: 85vh;
+    position: relative;
+    z-index: 99;
+}
+.homepage-5 .banner-inner .sub-title{
+    color: #fff
+}
+.homepage-5 .banner-inner-wrap{
+    height: 85vh;
+}
+.section-title h2 {
+    color: #D30909;
+}
+a.btn.btn-yellow:hover {
+    background: #fff !important;
+    color: #D30909;
+    border-color: #D30909;
+}
+.section-title:before {
+    background-color: #D30909;
+}
+.single-featured-box .icon img{
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+}
+.single-featured-box .icon{
+    top: 15px;
+}
+.single-featured-box:hover .icon{
+    top: 10px;
+}
+#navigation.style-1 ul a{
+    font-size: 18px;
+    padding: 6px 13px;
+}
+a.button.border, a.button{
+    padding: 10px 19px;
+}
+.parallax-searchs .welcome-text h1{
+    font-size: 42px;
+}
+.featured-boxes-inner{
+    padding-top: 25px;
+}
+.homepage-5 .info-help.h18{
+    padding: 9rem 0;
+    background: url(../images/bg/3634023-one-and-only-the-palm-hotel-dubai-united-arab-emirates.webp) no-repeat scroll center center;
+    background-size: cover;
+    position: relative;
+    z-index: 0 !important;
+    border-top-right-radius: 30px;
+    border-top-left-radius: 30px;
+    overflow: hidden;
+}
+.info-help .info-head .info-text h3,
+.info-help .info-head .info-text p{
+    color: #fff !important;
+}
+.services-home .border-1{
+    height: 100%;
+}
+.homepage-5 .info-help:before{
+    /* background: rgb(51 153 255 / 85%); */
+    background: rgba(211, 9, 9, 0.85);
+}
+#status, .status-mes{
+    background-image: url(../images/logo.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 200px;
+    left: 50%;
+    margin: -100px 0 0 -100px;
+    position: absolute;
+    top: 50%;
+    width: 200px;
+}
+.services-home .border-1,
+.services-home .service .media i{
+    background: #D30909;
+}
+.parallax-searchs .video-container{
+    position: absolute;
+}
+.parallax-searchs .video-container video{
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+}
+.parallax-searchs .video-container::after{
+    position: absolute;
+    content: '';
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#000000+0,000000+100&0.6+1,0.3+100 */
+    background: -moz-linear-gradient(top,  rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.4) 1%, rgba(0,0,0,0.1) 100%); /* FF3.6-15 */
+    background: -webkit-linear-gradient(top,  rgba(0,0,0,0.4) 0%,rgba(0,0,0,0.4) 1%,rgba(0,0,0,0.1) 100%); /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(to bottom,  rgba(0,0,0,0.4) 0%,rgba(0,0,0,0.4) 1%,rgba(0,0,0,0.1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#99000000', endColorstr='#4d000000',GradientType=0 ); /* IE6-9 */
+
+}
+.homepage-5 .rld-banner-tab{
+    justify-content: center;
+}
+.head-tr #navigation ul a{
+    color: #fff;
+}
+.logo-sticky{
+    display: none;
+}
+#header.cloned.sticky .logo-sticky{
+    display: block;
+}
+#header.cloned.sticky .logo-norm{
+    display: none;
+}
+.the-search #tabs_3 .rld-single-input input{
+    width: 512px;
+}
+.left-side{
+    width: 945px;
+}
+.revenu-cal-wrap{
+    position: fixed;
+    right: 0px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 999;
+}
+.link-triiger{
+    background: #D30909;
+    position: absolute;
+    right: -85px;
+    top: 50%;
+    transform: translateY(-50%) rotateZ(-90deg);
+    color: #fff;
+    border-radius: 8px;
+    padding: 8px 16px;
+    display: inline-block;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+.link-triiger:hover{
+    text-decoration: none;
+    color: #fff;
+}
+.revenu-cal-wrap .form-wrap{
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    width: 380px;
+    box-shadow: 0px 1px 4px 0px rgba(90, 189, 255, 0.3);
+    transform: translateX(380px);
+    -webkit-transform: translateX(380px);
+    -ms-transform: translateX(380px);
+    -moz-transform: translateX(380px);
+    visibility: hidden;
+    transition-duration: 0.3s;
+}
+.revenu-cal-wrap .form-wrap.open{
+    transform: translateX(0px);
+    -webkit-transform: translateX(0px);
+    -ms-transform: translateX(0px);
+    -moz-transform: translateX(0px);
+    visibility: visible;
+    transition-duration: 0.3s;
+}
+.revenu-cal-wrap .single-select,
+.revenu-cal-wrap .nice-select.open .list{
+    width: 100%;
+}
+.revenu-cal-wrap .title{
+    margin-bottom: 0px;
+    color: #D30909;
+}
+.revenu-cal-wrap .txt{
+    font-size: 14px;
+}
+.revenu-cal-wrap .btn.btn-yellow{
+    height: 40px;
+    line-height: 40px;
+    width: 130px;
+}
+.revenu-cal-wrap .btn.btn-yellow:hover{
+    background: #D30909;
+    color: #fff;
+    border-color: #D30909;
+}
+.revenu-cal-wrap .btn.btn-dark{
+    background: #3e4452;
+    height: 40px;
+    width: 130px;
+    border-color: #3e4452;
+    margin-left: 5px;
+}
+.revenu-cal-wrap .btn.btn-dark:hover{
+    background: #3e4452;
+    color: #fff;
+    border-color: #3e4452;
+}
+.agents a.button.border, a.button {
+    background-color: #D30909;
+}
+.inner-pages.hp-6.full .btn.btn-yellow {
+    background: #D30909;
+    -webkit-box-shadow: 0px 1px 4px 0px rgba(90, 203, 255, 0.3);
+    box-shadow: 0px 1px 4px 0px rgba(90, 203, 255, 0.3);
+}
+.inner-pages.hp-6.full .parallax-searchs .form-group .nice-select:hover, .inner-pages.hp-6.full .dropdown-filter span::after, .inner-pages.hp-6.full .btn.btn-yellow:hover {
+    color: #D30909;
+}
+.inner-pages .range-slider .ui-slider .ui-slider-handle {
+    border: 2px solid #D30909;
+}
+.inner-pages.homepage-4 .first-footer .navigation h3::after, .inner-pages.homepage-4 .first-footer .widget h3::after, .inner-pages.homepage-4 .first-footer .newsletters h3::after, .inner-pages.homepage-4 .first-footer .bloq-email .email input[type="submit"], .inner-pages.homepage-4 .go-up {
+    background: #D30909;
+}
+.inner-pages .range-slider .ui-widget-header {
+    background-color: #D30909;
+}
+.twitter-widget.contuct .twitter-area .text h5, .inner-pages .twitter-widget.contuct .twitter-area .text h5{
+    color: #000;
+}
+.twitter-widget.contuct .twitter-area .text h5 a, .inner-pages .twitter-widget.contuct .twitter-area .text h5 a{
+    color: #000;
+}
+.homepage-4 a.button.border, a.button, .homepage-4 .header-image .left .btn-white {
+    background: #D30909;
+    color: #fff !important;
+    -webkit-box-shadow: 0px 0px 0px 4px rgba(255, 255, 255, 0.2);
+    box-shadow: 0px 0px 0px 4px rgba(255, 255, 255, 0.2);
+}
+.schedule .theme-btn, .theme-btn:focus, .theme-btn:hover, .theme-btn:active {
+    color: #fff;
+    background: #D30909;
+}
+.widget-boxed .input-group .fa {
+    font-size: 18px !important;
+    color: #D30909;
+}
+.inner-pages .headings-2 .listing-title-bar h4 {
+    color: #D30909;
+}
+.sidebar-widget .author__contact li span i {
+    color: #D30909;
+}
+.inner-pages .add-review-photos,
+.agent-contact-form-sidebar .multiple-send-message {
+    background-color: #D30909;
+}
+.widget-boxed-header h4 .fa{
+    color: #D30909;
+}
+.inner-pages .blog .homes-content h5::after, .inner-pages .blog .blog-info.details h5::after, .inner-pages .blog .property-location h5::after, .inner-pages .blog .team.assigned h5::after, .inner-pages .carousel h5:after, .wprt-image-video.w50.pro h5:after, .similar-property h5:after, .ag-de .blog-section h5:after {
+    color: #D30909;
+    background-color: #D30909;
+}
+.inner-pages.homepage-4 #navigation.style-1 ul li:hover,
+#navigation.style-1 ul li:hover {
+    background: #D30909;
+}
+#preloader {
+    z-index: 99999;
+}
+.inner-pages .checkboxes input[type=checkbox]:checked + label:before {
+    background-color: #D30909;
+}
+.booking-price-detail.side-list{
+    margin-top: 20px;
+}
+.booking-price-detail.side-list ul li{
+    padding: 5px 5px;
+}
+.homepage-4 .btn:hover, .homepage-4 .popular-places .listing-badges .featured {
+    background: #aa0909;
+}
+.schedule .input-group-btn:not(:last-child) > .btn:hover, .input-group-btn:not(:first-child) > .btn:hover {
+    background: #D30909;
+}
+.login-and-register-form .close-reg,
+.login-and-register-form .custom-form .log-submit-btn{
+    background: #D30909;
+}
+.login-and-register-form .tabs-menu li.current a, .login-and-register-form .tabs-menu li a:hover {
+    background: #D30909;
+}
+.login-and-register-form .main-register h3 span strong {
+    color: #D30909;
+}
+.login-and-register-form .custom-form textarea, .login-and-register-form .custom-form input[type="text"], .login-and-register-form .custom-form input[type=email], .login-and-register-form .custom-form input[type=password], .login-and-register-form .custom-form input[type=button] {
+    padding: 8px 15px 8px 55px;
+}
+.login-and-register-form .close-reg{
+    right: 15px;
+}
+.login-and-register-form .main-register h3 {
+    padding: 20px 15px;
+}
+.login-and-register-form .soc-log a.facebook-log {
+    background: #1877F2;
+}
+.login-and-register-form .soc-log a.google-log {
+    background: #FFFFFF;
+    color: #595959;
+    border: 1px solid #dbd9d9;
+}
+.login-and-register-form .soc-log a.apple-log {
+    background: #000000;
+}
+.login-and-register-form .soc-log{
+    display: flex;
+}
+.login-and-register-form .soc-log a{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+    margin-right: 8px;
+}
+.login-and-register-form .soc-log a:last-child{
+    margin-right: 0px;
+}
+.login-and-register-form .soc-log a .icon{
+    width: 25px;
+    height: 25px;
+    margin-right: 8px;
+}
+.login-and-register-form .tabs-menu li{
+    margin-right: 0;
+    width: 100%;
+}
+.login-and-register-form .tabs-menu{
+    display: flex;
+}
+.login-and-register-form .tabs-menu li a{
+    width: 100%;
+    text-align: center;
+}
+.login-and-register-form .custom-form input {
+    margin-bottom: 15px;
+}
+.login-and-register-form #tabs-container{
+    padding: 0 15px;
+}
+.login-and-register-form .soc-log {
+    padding: 15px 15px;
+}
+.dashboard-bd .left-side{
+    margin-left: 0;
+}
+.user-profile-box .header,
+.user-profile-box{
+    background: #D30909;
+}
+.user-profile-box .detail ul li .active{
+    background: #aa0909;
+}
+.user-profile-box .detail ul li a{
+    color: #ffffff;
+}
+.dashboard-bd .active-user h2 {
+    color: #ffffff;
+}
+.dashboard-bd .sidebar-header {
+    background-color: #ffffff;
+}
+.btn-common {
+    background-color: #D30909;
+}
+.pagination-container .pagination .page-item .page-link {
+    color: #D30909;
+}
+.sidebar-widget .author__contact li a{
+    color: #666;
+}
+.btn.btn-common {
+    padding: 8px 20px;
+}
+.pagination-container .pagination .page-item .page-link {
+    padding: 10px 20px;
+}
+.pagination-container .pagination .page-item .page-link:hover {
+    background: #D30909;
+}
+.user-profile-box .profile-img{
+    border-color: #121B22;
+}
+.ui-elements .ui-buttons .btn-primary {
+    border-color: #D30909;
+    background-color: #D30909;
+}
+.ui-elements .ui-buttons .btn-primary:hover {
+    border-color: #aa0909;
+    background-color: #aa0909;
+}
+.actions.ui-elements .ui-buttons{
+    justify-content: flex-start;
+    display: flex;
+}
+.my-properties table tbody tr td.actions a {
+    color: #D30909;
+}
+.my-properties table tbody tr td.actions a:hover {
+    border-color: #aa0909;
+    background-color: #aa0909;
+    color: #FFFFFF;
+}
+.inner-pages .about-us.fh .popup-youtube{
+    color: #D30909;
+}
+.btn-primary {
+    color: #fff;
+    border-color: #D30909;
+    background-color: #D30909;
+}
+.login-and-register-form .custom-form .log-submit-btn{
+    width: 100%;
+}
+
+
+
+
+@media only screen and (max-width: 767px) {
+    #header {
+        padding: 22px 5px 80px 5px;
+    }
+    #logo {
+        width: 45%;
+    }
+    .homepage-5 .banner-inner-wrap{
+        height: 110vh;
+    }
+    .parallax-searchs .welcome-text h1 {
+        font-size: 26px !important;
+        line-height: 34px;
+        margin-bottom: 10px;
+    }
+    .homepage-5 .parallax-searchs.home17{
+        height: 100vh;
+    }
+    .the-search #tabs_3 .rld-single-input input {
+        width: 100%;
+    }
+    .rld-banner-tab .nav-item a {
+        padding: 0 7px;
+    }
+}

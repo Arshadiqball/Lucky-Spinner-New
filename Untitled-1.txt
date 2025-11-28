@@ -1,0 +1,18 @@
+import db/dump.sql 
+then run sqlchanges.sql 
+
+
+
+after avery change create pull request and merge in to master brach
+and if you want to get update just 
+run git remote update 
+and 
+git merge upstream/main 
+after that create pr
+clear?
+yes ok and on more thing
+on every deployemtn to serve it would be from git to server. nao manually uploads the files.
+
+if you want to upload just send me message i will get update on server.
+ok?
+ok ok setup db ask me if any problem.

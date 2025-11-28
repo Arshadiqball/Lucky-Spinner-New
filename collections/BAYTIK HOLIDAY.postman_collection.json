@@ -1,0 +1,1232 @@
+{
+	"info": {
+		"_postman_id": "a5961918-7f65-469d-9bd2-62d3627b4d8f",
+		"name": "BAYTIK HOLIDAY",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "CMS",
+			"item": [
+				{
+					"name": "FAQ",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{domain}}cms/faq",
+							"host": [
+								"{{domain}}cms"
+							],
+							"path": [
+								"faq"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ABOUT US",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{domain}}cms/about_us",
+							"host": [
+								"{{domain}}cms"
+							],
+							"path": [
+								"about_us"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "TERMS AND CONDITIONS",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{domain}}cms/terms_conditions",
+							"host": [
+								"{{domain}}cms"
+							],
+							"path": [
+								"terms_conditions"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "PRIVACY POLICY",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{domain}}cms/privacy_policy",
+							"host": [
+								"{{domain}}cms"
+							],
+							"path": [
+								"privacy_policy"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "TERMS OF USE",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{domain}}cms/terms_use",
+							"host": [
+								"{{domain}}cms"
+							],
+							"path": [
+								"terms_use"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "AUTHENTICATION",
+			"item": [
+				{
+					"name": "LOGIN",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.environment.set(\"access_token\", pm.response.json().access_token);"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "email",
+									"value": "soorajdxba@hotmail.com",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "123456789",
+									"type": "text"
+								},
+								{
+									"key": "device_type",
+									"value": "android",
+									"description": "android/ios",
+									"type": "text"
+								},
+								{
+									"key": "fcm_token",
+									"value": "qwerty",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/login",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SKIP LOGIN",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{domain}}auth/skip_login",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"skip_login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SIGNUP",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "first_name",
+									"value": "SOORAJ",
+									"type": "text"
+								},
+								{
+									"key": "last_name",
+									"value": "EK",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "soorajdxba1@hotmail.com",
+									"type": "text"
+								},
+								{
+									"key": "phone_number",
+									"value": "1234567890",
+									"type": "text"
+								},
+								{
+									"key": "device_type",
+									"value": "android",
+									"type": "text"
+								},
+								{
+									"key": "fcm_token",
+									"value": "121212",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "12345678",
+									"type": "text"
+								},
+								{
+									"key": "password_confirmation",
+									"value": "12345678",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/signup",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"signup"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "VERIFY OTP",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "user_id",
+									"value": "5",
+									"type": "text"
+								},
+								{
+									"key": "phone_otp",
+									"value": "123456",
+									"description": "default 123456 ",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/confirm_code",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"confirm_code"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "RESEND OTP",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "user_id",
+									"value": "5",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/resend_code",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"resend_code"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SOCIAL LOGIN",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.environment.set(\"access_token\", pm.response.json().access_token);"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "SOORAJ TEST",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "soorajdxbafb@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "social_key",
+									"value": "wsadas5d45a64564d5s6",
+									"type": "text"
+								},
+								{
+									"key": "fcm_token",
+									"value": "dfadsfddfdf",
+									"type": "text"
+								},
+								{
+									"key": "device_type",
+									"value": "android",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/social_login",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"social_login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "FORGOT PASSWORD",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "email",
+									"value": "soorajdxba@hotmail.com",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/password/forget_request",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"password",
+								"forget_request"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "RESET PASSWORD",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "phone_otp",
+									"value": "123456",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "12345678",
+									"type": "text"
+								},
+								{
+									"key": "password_confirmation",
+									"value": "12345678",
+									"type": "text"
+								},
+								{
+									"key": "user_id",
+									"value": "5",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/password/confirm_reset",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"password",
+								"confirm_reset"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "USER PROFILE",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "access_token",
+									"value": "{{access_token}}",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/user",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"user"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "LOGOUT",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "user_id",
+									"value": "5",
+									"type": "text"
+								},
+								{
+									"key": "access_token",
+									"value": "{{access_token}}",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/logout",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"logout"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "UPDATE PROFILE",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "access_token",
+									"value": "{{access_token}}",
+									"type": "text"
+								},
+								{
+									"key": "name",
+									"value": "TESTER",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "soorajdxba@hotmail.com",
+									"type": "text"
+								},
+								{
+									"key": "user_id",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/update_profile",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"update_profile"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CHANGE PASSWORD",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "user_id",
+									"value": "5",
+									"type": "text"
+								},
+								{
+									"key": "access_token",
+									"value": "{{access_token}}",
+									"type": "text"
+								},
+								{
+									"key": "old_password",
+									"value": "123456789",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "123456789",
+									"description": "new password",
+									"type": "text"
+								},
+								{
+									"key": "password_confirmation",
+									"value": "123456789",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/change_password",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"change_password"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CHANGE PHONE NUMBER",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "user_id",
+									"value": "5",
+									"type": "text"
+								},
+								{
+									"key": "access_token",
+									"value": "{{access_token}}",
+									"type": "text"
+								},
+								{
+									"key": "phone_number",
+									"value": "9947770054",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/change_phone",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"change_phone"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "VERIFY OTP",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "user_id",
+									"value": "5",
+									"type": "text"
+								},
+								{
+									"key": "phone_otp",
+									"value": "123466",
+									"type": "text"
+								},
+								{
+									"key": "access_token",
+									"value": "{{access_token}}",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/confirm_code_phone",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"confirm_code_phone"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "RESEND OTP",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "user_id",
+									"value": "5",
+									"type": "text"
+								},
+								{
+									"key": "access_token",
+									"value": "{{access_token}}",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}auth/resend_code_phone",
+							"host": [
+								"{{domain}}auth"
+							],
+							"path": [
+								"resend_code_phone"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "PROPERTY",
+			"item": [
+				{
+					"name": "AUTOCOMPLETE AREAS",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "keyword",
+									"value": "FGH",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}area_autofill",
+							"host": [
+								"{{domain}}area_autofill"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "FILTER DATAS",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{domain}}filter_datas",
+							"host": [
+								"{{domain}}filter_datas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "PROPERTY LIST",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "checkin",
+									"value": "07-02-2022",
+									"type": "text"
+								},
+								{
+									"key": "checkout",
+									"value": "07-02-2022",
+									"type": "text"
+								},
+								{
+									"key": "room",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "guest",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "area_id",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "amenity_id[]",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "price_range",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "area_range",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "bedroom",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "bathroom",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "property_type",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "property_status",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "`",
+									"value": "",
+									"description": "1/0",
+									"type": "text"
+								},
+								{
+									"key": "page",
+									"value": "1",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}list_properties",
+							"host": [
+								"{{domain}}list_properties"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "PROPERTY DETAILS",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "property_id",
+									"value": "6",
+									"type": "text"
+								},
+								{
+									"key": "checkin",
+									"value": "05-02-2022",
+									"type": "text"
+								},
+								{
+									"key": "checkout",
+									"value": "05-02-2022",
+									"type": "text"
+								},
+								{
+									"key": "room",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "guest",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}property_details",
+							"host": [
+								"{{domain}}property_details"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ADD REVIEWS",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "rating",
+									"value": "3",
+									"type": "text"
+								},
+								{
+									"key": "reviews",
+									"value": "dsadasdasd",
+									"type": "text"
+								},
+								{
+									"key": "user_id",
+									"value": "2",
+									"type": "text"
+								},
+								{
+									"key": "property_id",
+									"value": "6",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}add_reviews",
+							"host": [
+								"{{domain}}add_reviews"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SUMMARY",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "property_id",
+									"value": "16",
+									"type": "text"
+								},
+								{
+									"key": "checkin",
+									"value": "07-02-2022",
+									"type": "text"
+								},
+								{
+									"key": "checkout",
+									"value": "07-02-2022",
+									"type": "text"
+								},
+								{
+									"key": "rooms",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "guest",
+									"value": "",
+									"description": "optional",
+									"type": "text"
+								},
+								{
+									"key": "user_id",
+									"value": "2",
+									"description": "optional, if given will fetch name, phone and email to fill in checkout page",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}summary",
+							"host": [
+								"{{domain}}summary"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CHECKOUT",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "checkin",
+									"value": "07-02-2022",
+									"type": "text"
+								},
+								{
+									"key": "checkout",
+									"value": "07-02-2022",
+									"type": "text"
+								},
+								{
+									"key": "rooms",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "guest",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "property_id",
+									"value": "16",
+									"type": "text"
+								},
+								{
+									"key": "user_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "name",
+									"value": "tester",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "tester@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "phone_number",
+									"value": "9789454454",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}checkout",
+							"host": [
+								"{{domain}}checkout"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "SERVICES",
+			"item": [
+				{
+					"name": "LIST SERVICES",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{domain}}list_services",
+							"host": [
+								"{{domain}}list_services"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SERVICE DETAILS",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "service_id",
+									"value": "3",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}service_details",
+							"host": [
+								"{{domain}}service_details"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SERVICE CHECKOUT",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "booking_date",
+									"value": "07-02-2022",
+									"type": "text"
+								},
+								{
+									"key": "rooms",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "guest",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "service_id",
+									"value": "2",
+									"type": "text"
+								},
+								{
+									"key": "user_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "name",
+									"value": "tester",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "tester@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "phone_number",
+									"value": "9789454454",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}checkout_service",
+							"host": [
+								"{{domain}}checkout_service"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ADD SERVICE REVIEWS",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "rating",
+									"value": "3",
+									"type": "text"
+								},
+								{
+									"key": "reviews",
+									"value": "dsadasdasd",
+									"type": "text"
+								},
+								{
+									"key": "user_id",
+									"value": "2",
+									"type": "text"
+								},
+								{
+									"key": "service_id",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{domain}}add_service_review",
+							"host": [
+								"{{domain}}add_service_review"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "DASHBOARD",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{domain}}dashboard",
+					"host": [
+						"{{domain}}dashboard"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BOOKING HISTORY",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "booking_type",
+							"value": "property",
+							"description": "service/property",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{domain}}my_bookings",
+					"host": [
+						"{{domain}}my_bookings"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BOOKING DETAILS",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "booking_id",
+							"value": "17",
+							"type": "text"
+						},
+						{
+							"key": "booking_type",
+							"value": "property",
+							"description": "property/service",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{domain}}booking_details",
+					"host": [
+						"{{domain}}booking_details"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

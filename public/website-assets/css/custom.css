@@ -1,0 +1,79 @@
+.villa {
+    background-image: url('../images/find-the-place/Villas.jpeg');  
+}
+
+.penthouse {
+    background-image: url('../images/find-the-place/penthouse.jpeg');  
+}
+
+.town-house {
+    background-image: url('../images/find-the-place/Town-House.jpeg');  
+}
+
+
+.apartment{
+    background-image: url('../images/find-the-place/Apartment.jpeg');  
+}
+
+
+.find-prpry-box
+{
+	height: 400px;
+    background-size: cover;
+    background-repeat: no-repeat;
+	position: relative;
+	border-radius: 10px;
+}
+
+
+
+
+
+.find-prpry-box::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#1e5799+0,000000+100&0+0,0.8+100 */
+background: -moz-linear-gradient(top,  rgba(30,87,153,0) 0%, rgba(0,0,0,0.8) 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top,  rgba(30,87,153,0) 0%,rgba(0,0,0,0.8) 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom,  rgba(30,87,153,0) 0%,rgba(0,0,0,0.8) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#001e5799', endColorstr='#cc000000',GradientType=0 ); /* IE6-9 */
+    height: 200px;
+    left: 0;
+    bottom: 0;
+	transition: all .25s ease-in;
+}
+
+.find-prpry-box:hover:after
+{
+/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#000000+0,000000+100&0+0,1+100 */
+background: -moz-linear-gradient(top,  rgba(0,0,0,0) 0%, rgba(0,0,0,1) 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top,  rgba(0,0,0,0) 0%,rgba(0,0,0,1) 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom,  rgba(0,0,0,0) 0%,rgba(0,0,0,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#00000000', endColorstr='#000000',GradientType=0 ); /* IE6-9 */
+height: 100%;
+transition: all .25s ease-in;
+}
+
+
+
+
+
+
+
+.find-prpry-box .details {
+    position: absolute;
+    left: 35%;
+    bottom: 29px;
+	z-index: 999999; left: 0; right: 0;
+}
+
+.find-prpry-box .details h4 {
+    color: #fff;
+    font-size: 28px;
+}
+.find-prpry-box .details p {
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+}
